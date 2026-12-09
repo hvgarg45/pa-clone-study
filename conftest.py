@@ -20,6 +20,12 @@ NEEDS_DATA = {
 }
 
 
+# Individual tests in otherwise data-free modules that read the data directory.
+NEEDS_DATA_TESTS = {
+    "test_audited_amrfinder_files_use_the_same_naming",
+}
+
+
 def _have_data() -> bool:
     return DATA_ROOT.is_dir() and COHORT.is_file()
 
@@ -27,3 +33,13 @@ def _have_data() -> bool:
 def pytest_ignore_collect(collection_path, config):
     """These modules read the data at import time, so they must not be collected."""
     return collection_path.name in NEEDS_DATA and not _have_data()
+
+
+def pytest_collection_modifyitems(config, items):
+    """Skip single data-reading tests inside modules that otherwise import cleanly."""
+    if _have_data():
+        return
+    mark = pytest.mark.skip(reason="needs the input data tree; see README")
+    for item in items:
+        if item.name.split("[")[0] in NEEDS_DATA_TESTS:
+            item.add_marker(mark)
