@@ -1,0 +1,4 @@
+#FILE	SEQUENCE	START	END	STRAND	GENE	COVERAGE	COVERAGE_MAP	GAPS	%COVERAGE	%IDENTITY	DATABASE	ACCESSION	PRODUCT	RESISTANCE
+a.fna	c1	1	900	+	APH(3')-IIb	1-900/900	===============	0/0	100.00	99.50	card	X1	APH(3')-IIb protein	aminoglycoside
+a.fna	c1	1	900	+	aac(6')-Ib-cr	1-900/900	===============	0/0	100.00	99.50	card	X1	aac(6')-Ib-cr protein	aminoglycoside;fluoroquinolone
+a.fna	c1	1	900	+	APH(3')-IIb	1-900/900	===============	0/0	100.00	99.50	card	X1	APH(3')-IIb protein	aminoglycoside

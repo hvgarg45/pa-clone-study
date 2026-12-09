@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite the following."
+title: "Lineage-corrected analysis of the Pseudomonas aeruginosa resistome: supplementary data and code"
+# Add co-authors and ORCID identifiers before this repository is made public.
+authors:
+  - family-names: Garg
+    given-names: Harshvardhan
+    affiliation: "Indian Institute of Information Technology, Allahabad"
+version: "1.0.0"
+date-released: "2026-12-09"
+license: MIT

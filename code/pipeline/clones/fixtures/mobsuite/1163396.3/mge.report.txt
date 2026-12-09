@@ -1,0 +1,7 @@
+sample_id	molecule_type	primary_cluster_id	secondary_cluster_id	contig_id	size	gc	md5	mge_id	mge_acs	mge_type	mge_subtype	mge_length	mge_start	mge_end	contig_start	contig_end	length	sstrand	qcovhsp	pident	evalue	bitscore
+1163396.3.fna	chromosome			AKZG01000128.1 Pseudomonas aeruginosa CI27 Contig0133, whole genome shotgun sequence	248426	0.6591459831096584	aa0aee435d4fbfb31615c2b1484c08e3	00542	CP023316	ISPa32	IS3	1237	1	1237	187606	188838						
+1163396.3.fna	chromosome			AKZG01000062.1 Pseudomonas aeruginosa CI27 Contig0063, whole genome shotgun sequence	78891	0.6465883307348114	1230a82920c809d7cca15af07dd89b3f	00542	CP023316	ISPa32	IS3	1237	1	1237	8381	9614						
+1163396.3.fna	chromosome			AKZG01000008.1 Pseudomonas aeruginosa CI27 Contig0009, whole genome shotgun sequence	63960	0.673921200750469	d78f79e9d260873ae6196949690fe055	00542	CP023316	ISPa32	IS3	1237	1	1237	55120	56352						
+1163396.3.fna	chromosome			AKZG01000148.1 Pseudomonas aeruginosa CI27 Contig0154, whole genome shotgun sequence	5211	0.5196699289963539	4ee632053887992e1c6725ac31edb1c4	01400	CP016586.1	23s-rRNA	23S	3027	639	3026	10	2393						
+1163396.3.fna	chromosome			AKZG01000148.1 Pseudomonas aeruginosa CI27 Contig0154, whole genome shotgun sequence	5211	0.5196699289963539	4ee632053887992e1c6725ac31edb1c4	01399	CP016586.1	16s-rRNA	16S	1554	7	1544	3383	4914						
+1163396.3.fna	chromosome			AKZG01000013.1 Pseudomonas aeruginosa CI27 Contig0014, whole genome shotgun sequence	1171	0.6148590947907772	e41490fa9972671fa3940a85b45d68bd	00660	CP023316	IS222	IS3	1236	55	1236	1	1170						

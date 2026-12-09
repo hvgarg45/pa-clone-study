@@ -1,0 +1,12 @@
+{
+  "title": "Lineage-corrected analysis of the Pseudomonas aeruginosa resistome: supplementary data and code",
+  "upload_type": "dataset",
+  "description": "Supplementary data and analysis code for a comparative genomic study of the major global Pseudomonas aeruginosa high-risk clones: 7,620 quality-controlled genomes, twelve clones, per-genome accessions and MLST profiles, acquired resistance gene calls, virulence and mobile-element summaries, and laboratory susceptibility records.",
+  "creators": [
+    {"name": "Garg, Harshvardhan", "affiliation": "Indian Institute of Information Technology, Allahabad"}
+  ],
+  "keywords": ["Pseudomonas aeruginosa", "antimicrobial resistance", "comparative genomics",
+               "MLST", "high-risk clones", "horizontal gene transfer", "population structure"],
+  "license": "cc-by-4.0",
+  "access_right": "open"
+}
