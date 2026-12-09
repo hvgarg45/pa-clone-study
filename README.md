@@ -3,6 +3,7 @@
 Supplementary data and analysis code for a comparative genomic study of the major
 global *P. aeruginosa* high-risk clones.
 
+[![tests](https://github.com/hvgarg45/pa-clone-study/actions/workflows/tests.yml/badge.svg)](https://github.com/hvgarg45/pa-clone-study/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 [![Data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-green.svg)](LICENSE-DATA)
 

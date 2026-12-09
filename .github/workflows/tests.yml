@@ -1,0 +1,20 @@
+name: tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      # Unit tests. Tests that validate a completed analysis run need the input
+      # data tree (~250 GB) and are skipped by conftest.py when it is absent.
+      - run: python -m pytest code/pipeline/clones -q -p no:cacheprovider
