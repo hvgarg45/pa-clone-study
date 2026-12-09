@@ -12,6 +12,7 @@ clones (sequence types with at least 100 genomes in the cohort).
 | `S4_virulence_by_genome.csv` | 7,620 | Virulence gene counts by VFDB category, and T3SS effector type, per genome |
 | `S5_mobile_elements_by_genome.csv` | 7,620 | Integron calls, replicon count, carbapenemase carriage and resistance burden per genome |
 | `S6_susceptibility.csv` | 5,994 | Laboratory susceptibility records (S/R) for phenotyped cohort genomes |
+| `Supplementary_Data_1_genomes.csv` | 7,620 | One row per genome: metadata, lineage, 222 resistance gene families, virulence counts, susceptibility |
 | `S7_analysis_results.xlsx` | - | Aggregated analysis results (20 sheets) |
 
 Genome assemblies are public and were obtained from BV-BRC; `assembly_accession` and

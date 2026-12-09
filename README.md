@@ -16,6 +16,13 @@ Mechanism carriage is then tested against laboratory susceptibility within clone
 
 ## Data
 
+**`data/Supplementary_Data_1_genomes.csv` is the single-table supplementary file**:
+one row per genome, 7,620 x 278 — identity and provenance, assembly quality, lineage
+with the seven MLST loci, summary counts, then wide blocks prefixed `VF_` (virulence
+counts by VFDB category), `AMR_` (222 acquired resistance gene families, 0/1) and
+`AST_` (laboratory susceptibility per drug, blank where untested). The files below
+hold the same information in long form.
+
 | File | Rows | Contents |
 |---|---|---|
 | `data/S1_genomes.csv` | 7,620 | Accession, BioSample, sequence type, clone, country, year, assembly quality |
