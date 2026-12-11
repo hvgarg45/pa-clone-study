@@ -16,7 +16,7 @@ Run order is the order of `run_analysis.py`; every step writes to `results/clone
 |---|---|---|
 | `run_screens.py` | assemblies | per-genome tool outputs (AMRFinderPlus, ABRicate/CARD, VFDB, PlasmidFinder, IntegronFinder, MOB-suite) |
 | `genes.py` | AMRFinderPlus | acquired/intrinsic split, gene families |
-| `card.py` | ABRicate/CARD | `card_profiles.csv`, `card_gene_carriage.csv` |
+| `card.py` | ABRicate/CARD | `card_profiles.csv`, `card_gene_carriage.csv` (Figure 5) |
 | `virulence.py` | ABRicate/VFDB | virulence counts by category |
 | `mobile.py` | IntegronFinder, PlasmidFinder | integron and replicon calls |
 
@@ -24,8 +24,8 @@ Run order is the order of `run_analysis.py`; every step writes to `results/clone
 
 | Module | Writes | Appears as |
 |---|---|---|
-| `stats.py` via `run_analysis.py` | `burden_kruskal.csv`, `burden_one_vs_rest.csv` | Figure C3; Supplementary Data 6 |
-| | `virulence_kruskal.csv`, `virulence_one_vs_rest.csv` | Figure C2; Supplementary Data 3 |
+| `stats.py` via `run_analysis.py` | `burden_kruskal.csv`, `burden_one_vs_rest.csv` | Figure 3b; Supplementary Data 6 |
+| | `virulence_kruskal.csv`, `virulence_one_vs_rest.csv` | Figure 4; Supplementary Data 3 |
 | | `carriage_by_clone.csv` | Supplementary Data 7 |
 | | `family_prevalence_by_clone.csv` | Figure 3a |
 
@@ -33,7 +33,7 @@ Run order is the order of `run_analysis.py`; every step writes to `results/clone
 
 | Module | Writes | Appears as |
 |---|---|---|
-| `cooccur.py` | `cooccurrence.csv` | Figure 3d; Supplementary Data 8 |
+| `cooccur.py` | `cooccurrence.csv` | Figure 3c, 3d; Supplementary Data 8 |
 | | `cooccurrence_card.csv`, `cooccurrence_derep.csv` | sensitivity analyses |
 | `regain_run.py` | `regain_acquired/regain_edges.csv` | Supplementary Data 9 |
 | | `regain_acquired/regain_vs_cmh.csv` | Figure 6b; Supplementary Data 10 |
@@ -46,7 +46,7 @@ within-ST estimate stays significant, **clonal** when only the pooled one is.
 
 | Module | Writes | Appears as |
 |---|---|---|
-| `plasmids.py`, `plasmid_stats.py` | `mob_genome.csv`, `mob_carriage_by_clone.csv`, `mob_cluster_by_clone.csv` | Figure C3; Supplementary Data 4 |
+| `plasmids.py`, `plasmid_stats.py` | `mob_genome.csv`, `mob_carriage_by_clone.csv`, `mob_cluster_by_clone.csv` | Figure 8; Supplementary Data 4 |
 | `mob_filter.py`, `mob_g.py`, `mob_region.py` | `mob_gtest_summary.csv`, `pf_*.csv` | plasmid-calling sensitivity |
 | `run_analysis.py` (cross) | `replicon_gene_mobsuite.csv` | Supplementary Data 11 |
 
@@ -61,7 +61,7 @@ within-ST estimate stays significant, **clonal** when only the pooled one is.
 
 | Module | Writes |
 |---|---|
-| `figures.py`, `figures_plasmid.py` | `figures/clones/paper/*.pdf` and `.png` |
+| `figures.py`, `figures_plasmid.py` | `figures/clones/paper/*.pdf` and `.png` (manuscript Figures 1-8) |
 | `make_supplementary.py` | `data/S1`-`S7`, `Supplementary_Data_1_genomes.csv` |
 | `make_workbook.py` | `data/Supplementary_Data.xlsx` (14 sheets) |
 | `report/build.py` | the manuscript and report |

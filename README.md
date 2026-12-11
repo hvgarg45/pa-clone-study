@@ -1,4 +1,6 @@
-# Lineage-corrected analysis of the *Pseudomonas aeruginosa* resistome
+# Lineage-corrected comparative genomics of *Pseudomonas aeruginosa*
+
+*Clone-specific resistance and virulence strategies across 7,620 genomes*
 
 Supplementary data and analysis code for a comparative genomic study of the major
 global *P. aeruginosa* high-risk clones.
@@ -19,7 +21,9 @@ of common acquired resistance gene families both pooled and **within** sequence 
 that shared ancestry cannot create an apparent gene association; and tests mechanism
 carriage against laboratory susceptibility inside each clone.
 
-![Population structure](figures/C1_population.png)
+![Study workflow](figures/Fig1_workflow.png)
+
+*Figure 1. Study workflow. Every figure, with its caption, is in [`figures/`](figures/README.md).*
 
 ## Repository layout
 
@@ -27,7 +31,7 @@ carriage against laboratory susceptibility inside each clone.
 data/        supplementary tables (see data/DATA_DICTIONARY.md)
 code/        the analysis package and its test suite
 docs/        ANALYSIS_MAP.md - which module produces which output and figure
-figures/     main figures as PNG
+figures/     the manuscript figures, with captions in figures/README.md
 ```
 
 ## Data
